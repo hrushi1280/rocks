@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Students studying together in a bright, modern library.",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "students library"
+    },
+    {
+      "id": "quiz-card",
+      "description": "An abstract image representing ideas and personality.",
+      "imageUrl": "https://picsum.photos/seed/quiz/600/400",
+      "imageHint": "abstract puzzle"
+    },
+    {
+      "id": "explorer-card",
+      "description": "A beautiful photo of a university campus.",
+      "imageUrl": "https://picsum.photos/seed/explorer/600/400",
+      "imageHint": "university campus"
+    },
+    {
+      "id": "pathways-card",
+      "description": "A signpost with multiple arrows pointing to different directions.",
+      "imageUrl": "https://picsum.photos/seed/pathways/600/400",
+      "imageHint": "path signpost"
+    },
+    {
+      "id": "video-thumbnail",
+      "description": "A thumbnail for an explainer video.",
+      "imageUrl": "https://picsum.photos/seed/video/1280/720",
+      "imageHint": "play button"
+    },
+    {
+      "id": "college-1",
+      "description": "A government college building.",
+      "imageUrl": "https://picsum.photos/seed/college1/400/300",
+      "imageHint": "college building"
+    },
+    {
+      "id": "college-2",
+      "description": "A modern private university building.",
+      "imageUrl": "https://picsum.photos/seed/college2/400/300",
+      "imageHint": "modern university"
+    },
+    {
+      "id": "college-3",
+      "description": "A college campus with green lawns.",
+      "imageUrl": "https://picsum.photos/seed/college3/400/300",
+      "imageHint": "college lawn"
+    },
+    {
+      "id": "dashboard-header",
+      "description": "Abstract background for dashboard header",
+      "imageUrl": "https://picsum.photos/seed/dashhead/1200/300",
+      "imageHint": "abstract gradient"
+    },
+    {
+      "id": "counselor-1",
+      "description": "Portrait of a friendly female counselor.",
+      "imageUrl": "https://picsum.photos/seed/counselor1/400/400",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "counselor-2",
+      "description": "Portrait of an experienced male counselor.",
+      "imageUrl": "https://picsum.photos/seed/counselor2/400/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "counselor-3",
+      "description": "Portrait of a young, approachable career advisor.",
+      "imageUrl": "https://picsum.photos/seed/counselor3/400/400",
+      "imageHint": "young person"
+    }
+  ]
+}
